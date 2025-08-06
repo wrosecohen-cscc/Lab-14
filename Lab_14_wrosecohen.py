@@ -1,5 +1,5 @@
 """
-Lab14_wrosecohen_q1.py
+Lab14_wrosecohen_1.py
 Willa Rose-Cohen
 This program plots the sine function from 0° to 360°, using two lists for x and y values
 08-06-2025
